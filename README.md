@@ -4,16 +4,16 @@ A production-grade distributed task queue system built with Go, Redis, and Docke
 
 ## Features
 
-✅ **Asynchronous Task Processing** - Queue tasks and process them asynchronously with worker pools
-✅ **Horizontal Scalability** - Multiple worker instances can process tasks concurrently
-✅ **Retry Mechanism** - Automatic retry with exponential backoff for failed tasks
-✅ **Dead-Letter Queue** - Failed tasks moved to DLQ after max retries
-✅ **Task Status Tracking** - Real-time status tracking (pending, processing, completed, failed)
-✅ **RESTful API** - Clean API for task management
-✅ **Graceful Shutdown** - Safe shutdown with context-based cancellation
-✅ **Structured Logging** - Comprehensive logging for debugging and monitoring
-✅ **Docker Support** - Docker and docker-compose setup for easy deployment
-✅ **Worker Pool Pattern** - Efficient job scheduling with configurable workers
+- ✅ **Asynchronous Task Processing** - Queue tasks and process them asynchronously with worker pools
+- ✅ **Horizontal Scalability** - Multiple worker instances can process tasks concurrently
+- ✅ **Retry Mechanism** - Automatic retry with exponential backoff for failed tasks
+- ✅ **Dead-Letter Queue** - Failed tasks moved to DLQ after max retries
+- ✅ **Task Status Tracking** - Real-time status tracking (pending, processing, completed, failed)
+- ✅ **RESTful API** - Clean API for task management
+- ✅ **Graceful Shutdown** - Safe shutdown with context-based cancellation
+- ✅ **Structured Logging** - Comprehensive logging for debugging and monitoring
+- ✅ **Docker Support** - Docker and docker-compose setup for easy deployment
+- ✅ **Worker Pool Pattern** - Efficient job scheduling with configurable workers
 
 ## Quick Start
 
